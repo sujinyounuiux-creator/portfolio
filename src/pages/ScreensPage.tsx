@@ -150,6 +150,7 @@ const groups: Group[] = [
     title: 'Rizsq',
     note: 'Social media posts for a farming app, made as a volunteer.',
     shots: [
+      { src: '/images/rizsq/rizsq-clean-soil.webp', alt: 'Rizsq post for World Pollution Prevention Day: “Clean Soil. Strong Farms. Shared Future.” in yellow over a farm field at sunset, with “Preventing pollution starts with how we handle waste, together.”', w: 1080, h: 1350, device: 'post', label: 'Post' },
       { src: '/images/rizsq/rizsq-communities.webp', alt: 'Rizsq post “Growing Food, Growing Communities” above a photo of women planting rice.', w: 1080, h: 1350, device: 'post', label: 'Post' },
       { src: '/images/rizsq/rizsq-growing.webp', alt: 'Rizsq post “Growing Together, Feeding the Future.” with farmers planting rice seedlings.', w: 1080, h: 1350, device: 'post', label: 'Post' },
       { src: '/images/rizsq/rizsq-farmer.webp', alt: 'Rizsq post: a woman carrying her baby while tending young plants.', w: 1080, h: 1080, device: 'post', label: 'Post' },

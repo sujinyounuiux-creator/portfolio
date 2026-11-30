@@ -46,5 +46,11 @@ export const volunteer = glueAll({
       width: 1080,
       height: 1350,
     },
+    {
+      src: '/images/rizsq/rizsq-clean-soil.webp',
+      alt: 'Rizsq post for World Pollution Prevention Day: “Clean Soil. Strong Farms. Shared Future.” in yellow over a farm field at sunset, with “Preventing pollution starts with how we handle waste, together.”',
+      width: 1080,
+      height: 1350,
+    },
   ],
 })

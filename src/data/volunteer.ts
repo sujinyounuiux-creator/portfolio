@@ -9,10 +9,11 @@ export const volunteer = glueAll({
   title: 'Rizsq: Social Media Design',
   label: 'Volunteer · in progress',
   summary:
-    'I volunteer with Samawada, a charity, where I help create social media posts for Rizsq and work on the app’s UI/UX design. The project is still ongoing, and these are some of the designs I’ve worked on so far.',
+    'I volunteer with Samawada, a charity, where I create social media posts for Rizsq and work on the app’s UI/UX design. Every post follows the Rizsq brand: its logo, dark green and a yellow wheat motif, with farm photography and short headlines. The project is ongoing, and these are some of the designs I’ve made so far.',
   facts: [
     { label: 'When', value: '2026.10 to present' },
     { label: 'Role', value: 'Social media design · UI/UX' },
+    { label: 'Formats', value: '16:9 banner · 1:1 and 4:5 posts' },
     { label: 'Tools', value: 'Canva · Adobe Illustrator' },
   ],
   photos: [

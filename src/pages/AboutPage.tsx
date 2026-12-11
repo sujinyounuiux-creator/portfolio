@@ -8,7 +8,7 @@ import { site } from '../data/site'
 import { usePageMeta } from '../hooks/usePageMeta'
 
 export function AboutPage() {
-  usePageMeta('About', `About ${site.name}: a UX/UI designer in ${site.location} with a background in network engineering.`)
+  usePageMeta('About', `About ${site.name}: a graphic and UX/UI designer in ${site.location} with a background in network engineering.`)
 
   return (
     <div className="about">

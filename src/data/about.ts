@@ -7,7 +7,7 @@ export const about = glueAll({
   greeting: 'Hi! I’m',
 
   intro: [
-    'A UX/UI designer in Vancouver. I’m passionate about **creating beautiful designs that empower people**.',
+    'A graphic and UX/UI designer in Vancouver. I’m passionate about **creating beautiful designs that empower people**, and I love the details: type, spacing and colour that make a layout click.',
     'I spent six years as a network engineer in Japan, where I learned to think logically and break complex problems into clear steps. In UI/UX design, I combine that technical mindset with creativity and empathy. I’m cheerful and easy to talk to. I used to explain technical solutions to clients, and now I enjoy working with teammates and users in English, Korean and Japanese. I believe the best designs are clear and useful, with a little personality.',
   ],
 
@@ -27,6 +27,10 @@ export const about = glueAll({
 
   skills: [
     {
+      title: 'Visual & Graphic Design',
+      items: ['Typography', 'Color Theory', 'Layout & Composition', 'Social Media Graphics', 'Photo Editing', 'Branding', 'Visual Consistency'],
+    },
+    {
       title: 'UI & Product Design',
       items: ['Responsive Web & Mobile Design', 'Design Systems', 'Visual Hierarchy', 'Interaction Design'],
     },
@@ -37,10 +41,6 @@ export const about = glueAll({
     {
       title: 'Product Design',
       items: ['User Centered Design', 'Journey Mapping', 'Design Thinking', 'UX Problem Solving', 'Feature Prioritization', 'Iterative Design'],
-    },
-    {
-      title: 'Visual Design',
-      items: ['Typography', 'Color Theory', 'Visual Communication', 'UI Components', 'Branding', 'Visual Consistency'],
     },
   ],
 

@@ -10,7 +10,7 @@ export const site = glueAll({
   // From the "About me" frame in the Portfolio Figma file.
   name: 'Sujin Youn',
   firstName: 'Sujin',
-  role: 'UX/UI Designer',
+  role: 'Graphic & UX/UI Designer',
   location: 'Vancouver, BC',
 
   // From the "End" frame in the Portfolio Figma file.
@@ -49,7 +49,7 @@ export const site = glueAll({
   // Each links to matching work. Graphic Design points to the ASCLO gallery on Home.
   specialties: [
     { label: 'UX/UI Design', href: '/#work', primary: true },
-    { label: 'Graphic Design', href: '/#asclo', primary: false },
+    { label: 'Graphic Design', href: '/#volunteer', primary: false },
     { label: 'Visual Design', href: '/#work', primary: false },
   ],
 
@@ -57,8 +57,8 @@ export const site = glueAll({
   // location stickers are separate). They are plain labels, not links.
   // group sets the colour: design (blue), language (coral), it (teal).
   heroTags: [
-    { label: 'English', group: 'language' },
     { label: 'Graphic Design', group: 'design' },
+    { label: 'English', group: 'language' },
     { label: 'Korean', group: 'language' },
     { label: 'Japanese', group: 'language' },
   ] as { label: string; group: 'design' | 'language' | 'it' }[],

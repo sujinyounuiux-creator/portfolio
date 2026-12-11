@@ -6,18 +6,18 @@ import { VolunteerWork } from '../components/VolunteerWork'
 import { site } from '../data/site'
 import { usePageMeta } from '../hooks/usePageMeta'
 
-// hero → featured works → volunteer work → ASCLO gallery → contact
+// hero → volunteer work (Rizsq social design) → featured works → ASCLO gallery → contact
 export function HomePage() {
   usePageMeta(
     null,
-    `${site.name} is a UX/UI designer in ${site.location}. ${site.slogan} Case studies: BCA Website Redesign, Open Door Yoga, PROFITKEY and LastCow.`,
+    `${site.name} is a graphic and UX/UI designer in ${site.location}. Social media design for Rizsq, and case studies: BCA Website Redesign, Open Door Yoga, PROFITKEY and LastCow.`,
   )
 
   return (
     <>
       <HeroSection />
-      <FeaturedWorks />
       <VolunteerWork />
+      <FeaturedWorks />
       <AscloGallery />
       <ContactCTA />
     </>

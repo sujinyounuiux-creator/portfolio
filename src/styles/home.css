@@ -988,6 +988,9 @@ button.wiggle {
 }
 
 /* ── Volunteer work (Home only): designs side by side at the same height ── */
+.volunteer__grid + .volunteer__grid {
+  margin-top: clamp(0.75rem, 2vw, 1.25rem);
+}
 .volunteer__grid {
   display: flex;
   flex-wrap: wrap;

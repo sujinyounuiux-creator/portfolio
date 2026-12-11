@@ -6,7 +6,7 @@ export function AscloGallery() {
     <section id="asclo" className="section asclo" aria-labelledby="asclo-title">
       <div className="container">
         <header className="section-head-c">
-          <p className="asclo__label wiggle">{asclo.label}</p>
+          <p className="asclo__label">{asclo.label}</p>
           <h2 id="asclo-title" className="section-title">
             {asclo.title}
           </h2>

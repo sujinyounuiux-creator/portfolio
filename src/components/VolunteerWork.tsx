@@ -9,7 +9,7 @@ export function VolunteerWork() {
     <section id="volunteer" className="section volunteer" aria-labelledby="volunteer-title">
       <div className="container">
         <header className="section-head-c">
-          <p className="asclo__label wiggle">{volunteer.label}</p>
+          <p className="asclo__label">{volunteer.label}</p>
           <h2 id="volunteer-title" className="section-title">
             {volunteer.title}
           </h2>

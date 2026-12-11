@@ -12,9 +12,10 @@ const bg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" hei
   <circle cx="900" cy="330" r="250" fill="#E3EAF3"/>
   <text x="80" y="255" font-family="${FONT}" font-size="86" font-weight="700" fill="${INK}">Sujin Youn</text>
   <path d="M84 282 C200 270 340 268 516 276" fill="none" stroke="#7A9CC6" stroke-width="9" stroke-linecap="round"/>
-  <text x="80" y="346" font-family="${FONT}" font-size="31" font-weight="700" fill="${BLUE}">UX/UI Designer · Vancouver, BC</text>
-  <text x="80" y="412" font-family="${FONT}" font-size="28" fill="#4A5160">I design the connection between</text>
-  <text x="80" y="450" font-family="${FONT}" font-size="28" fill="#4A5160">people and technology.</text>
+  <text x="80" y="346" font-family="${FONT}" font-size="31" font-weight="700" fill="${BLUE}">Graphic &amp; UX/UI Designer</text>
+  <text x="80" y="386" font-family="${FONT}" font-size="26" font-weight="700" fill="${BLUE}">Vancouver, BC</text>
+  <text x="80" y="446" font-family="${FONT}" font-size="28" fill="#4A5160">I design the connection between</text>
+  <text x="80" y="484" font-family="${FONT}" font-size="28" fill="#4A5160">people and technology.</text>
 </svg>`)
 const character = await sharp('public/images/character.webp').resize({ height: 520 }).png().toBuffer()
 const { width } = await sharp(character).metadata()
